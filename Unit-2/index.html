@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RISU Tech Fest Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- RISU Technical Event Registration Form -->
+
+    <div class="container">
+
+        <h1>RISU Tech Fest 2026</h1>
+
+        <p class="description">
+            Rungta International Skills University invites students to participate in its Technical Fest. Explore your
+            technical skills, creativity and problem-solving abilities through exciting competitions and activities.
+        </p>
+
+        <h2>Participant Registration</h2>
+
+        <form action="#" method="post">
+
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter 10-digit phone number" pattern="[0-9]{10}" maxlength="10" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label for="course">Course / Department</label>
+                <select id="course" name="course" required>
+                    <option value="">Select your department</option>
+                    <option value="CSE">Computer Science and Engineering</option>
+                    <option value="IT">Information Technology</option>
+                    <option value="ECE">Electronics and Communication</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="category">
+
+                <label>Select Your Event</label>
+
+                <div class="category-option">
+                    <input type="radio" id="hackathon" name="event" value="Hackathon" required>
+                    <label for="hackathon">Hackathon</label>
+                </div>
+
+                <div class="category-option">
+                    <input type="radio" id="debugging" name="event" value="Debugging Marathon">
+                    <label for="debugging">Debugging Marathon</label>
+                </div>
+
+                <div class="category-option">
+                    <input type="radio" id="cyber" name="event" value="Cyber Security Challenge">
+                    <label for="cyber">Cyber Security Challenge</label>
+                </div>
+
+                <div class="category-option">
+                    <input type="radio" id="quiz" name="event" value="Tech Quiz">
+                    <label for="quiz">Technical Quiz</label>
+                </div>
+
+
+            </div>
+
+            <div class="terms">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the event terms and conditions.</label>
+            </div>
+
+            <div class="buttons">
+                <button type="submit" class="submit-btn">Register Now</button>
+                <button type="reset" class="reset-btn">Reset</button>
+            </div>
+
+        </form>
+
+        <footer>
+            Rungta International Skills University | RISU Tech Fest 2026
+        </footer>
+
+    </div>
+
+</body>
+</html>
